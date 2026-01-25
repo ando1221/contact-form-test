@@ -15,23 +15,37 @@ docker compose up -d --build
 ```bash
 docker compose exec php bash
 ```
-4. Laravel初期設定
+4. Laravel install
 ```bash
 composer install
-cp .env.example .env
-php artisan key:generate
 ```
 5. .envファイルを「docker-compose.yml」 と同じ設定に変更
 ```bash
+cp .env.example .env
 DB_HOST=mysql
 DB_DATABASE=laravel_db
 DB_USERNAME=laravel_user
 DB_PASSWORD=laravel_pass
 ```
+6. アプリケーションキーを生成
+```bash
+php artisan key:generate
+```
 6. マイグレーション & シーディング
 ```bash
 php artisan migrate --seed
 ```
+
+## 権限設定について（初回のみ）
+
+Docker 環境で Laravel を起動する際、<br>
+storage および bootstrap/cache ディレクトリに書き込み権限が無く<br>
+エラーが発生する場合があります。<br>
+<br>
+その場合は、php コンテナ内で storage と bootstrap/cache に<br>
+書き込み権限を付与することでアプリケーションが正常に動作します。<br>
+
+※ 本設定はローカル開発環境向けです。<br>
 
 ## 使用技術(実行環境)
 PHP 8.x<br>
