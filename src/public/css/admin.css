@@ -1,0 +1,317 @@
+/* =========================================
+  Admin画面：ページ全体
+========================================= */
+.admin {
+    width: min(980px, 92vw);
+    margin: 0 auto;
+}
+
+/* Admin：全体コンテナ */
+.admin__container {
+    width: min(980px, 92vw);
+    margin: 0 auto;
+}
+
+/* 検索フォーム */
+.admin-search {
+    width: 100%;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.admin-search__right {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.admin-search input[type="text"],
+.admin-search select,
+.admin-search input[type="date"] {
+    height: 30px;
+    border: 1px solid #ece6dd;
+    background: #F4F4F4;
+    padding: 6px 10px;
+    font-size: 12px;
+    color: #82756A;
+    outline: none;
+}
+
+.admin-search input[type="text"] {
+    width: 260px;
+}
+
+.admin-search select {
+    width: 100px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding-right: 30px;
+    background-image:
+        linear-gradient(45deg, transparent 50%, #82756A 50%),
+        linear-gradient(135deg, #82756A 50%, transparent 50%);
+    background-position:
+        calc(100% - 16px) 12px,
+        calc(100% - 10px) 12px;
+    background-size: 6px 6px;
+    background-repeat: no-repeat;
+}
+
+.admin-search select[name="category_id"] {
+    width: 240px;
+    padding-right: 40px;
+}
+
+.admin-search input[type="date"] {
+    width: 140px;
+    height: 30px;
+    border: 1px solid #ece6dd;
+    background-color: #F4F4F4;
+    padding: 6px 30px 6px 10px;
+    font-size: 12px;
+    color: #82756A;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    position: relative;
+    background-image:
+        linear-gradient(45deg, transparent 50%, #82756A 50%),
+        linear-gradient(135deg, #82756A 50%, transparent 50%);
+    background-position:
+        calc(100% - 16px) 12px,
+        calc(100% - 10px) 12px;
+    background-size: 6px 6px;
+    background-repeat: no-repeat;
+}
+
+.admin-search input[type="date"]::-webkit-calendar-picker-indicator {
+    opacity: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 30px;
+    height: 100%;
+    cursor: pointer;
+}
+
+.search-btn {
+    height: 30px;
+    min-width: 64px;
+    border: 1px solid #82756A;
+    background: #82756A;
+    color: #fff;
+    font-size: 12px;
+}
+
+.reset-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    min-width: 64px;
+    background: #D9C6B5;
+    color: #FFFFFF;
+    font-size: 12px;
+}
+
+/*Admin：エクスポート + ページネーション */
+.admin-toolbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 25px 0 15px;
+}
+
+.export-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    min-width: 100px;
+    padding: 0 18px;
+    background: #f3f1ee;
+    color: #82756A;
+    font-size: 13px;
+}
+
+.admin-pagination-wrap {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.admin-pagination__list {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.admin-pagination__link {
+    width: 24px;
+    height: 24px;
+    margin-left: -1px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ece6dd;
+    background: #fff;
+    font-size: 12px;
+    color: #82756A;
+    text-decoration: none;
+    
+}
+
+.admin-pagination__item:first-child .admin-pagination__link {
+    margin-left: 0;
+}
+
+.admin-pagination__item.is-active .admin-pagination__link {
+    background: #82756A;
+    border-color: #6f5b4d;
+    color: #fff;
+}
+
+.admin-pagination__item.is-disabled .admin-pagination__link {
+    cursor: default;
+}
+
+/*一覧 */
+.admin-grid {
+    display: grid;
+    grid-template-columns: 160px 80px 0.7fr 220px 0.3fr;
+    align-items: center;
+    border-left: 1px solid #eee6dc;
+    border-right: 1px solid #eee6dc;
+}
+
+.admin-grid--header {
+    background: #82756A;
+    color: #fff;
+    font-size: 14px;
+}
+
+.admin-grid--row {
+    background: #fff;
+    font-size: 14px;
+    height: 60px;
+    border-bottom: 1px solid #eee6dc;
+}
+
+.admin-grid__cell {
+    padding: 12px;
+}
+
+.admin-grid__cell--detail {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+.detail-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 25px;
+    min-width: 55px;
+
+    font-size: 12px;
+    border: 1px solid #ece6dd;
+    background: #F4F4F4;
+    color: #82756A;
+    border-radius: 2px;
+}
+
+.admin-grid--row:hover {
+    background: #faf7f2;
+}
+
+/* モーダル */
+.modal {
+    display: none;
+}
+
+.modal:target {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+}
+
+.modal__content {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: min(600px, 92vw);
+    height: min(700px, 92vw);
+    margin: 70px auto 0;
+    background: #fff;
+    border: 1px solid #eee6dc;
+    padding: 50px 18px 26px;
+    border-radius: 2px;
+    box-shadow:
+    0 12px 12px rgba(0, 0, 0, 0.14);
+}
+
+.modal__close {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid #82756A;
+    color: #82756A;
+    border-radius: 50%;
+    background: #fff;
+    font-size: 22px;
+}
+
+.modal__list {
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    max-width: 600px;
+    column-gap: 20px;
+    row-gap: 24px;
+    margin: 24px auto 22px;
+    padding: 0 8px;  
+    font-size: 15px;
+}
+
+.modal__list-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.modal__list dt {
+    font-weight: 700;
+}
+
+.modal__content-text {
+    line-height: 1.7;
+}
+.modal__content form {
+    margin-top: auto;
+}
+
+.delete-btn {
+    display: block;
+    bottom: 0;
+    margin: 0 auto;
+    height: 34px;
+    min-width: 90px;
+    border: 1px solid #b33;
+    background: #b33;
+    color: #fff;
+    font-size: 12px;
+    border-radius: 2px;
+}

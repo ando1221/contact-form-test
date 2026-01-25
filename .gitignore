@@ -1,0 +1,19 @@
+# Laravel
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+.env
+.env.*
+.phpunit.result.cache
+
+# Docker / MySQL
+/docker/mysql/data
+
+# IDE
+/.idea
+/.vscode
+
+# OS
+.DS_Store
+*:Zone.Identifier

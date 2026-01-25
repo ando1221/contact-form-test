@@ -1,0 +1,140 @@
+/* =========================================
+  共通：全ページの土台
+========================================= */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    color: #82756A;
+    font-family: "Inika";
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* =========================================
+  共通：ヘッダー（FashionablyLate + 右上Logout）
+========================================= */
+.header {
+    border-bottom: 1px solid #eee6dc;
+    background: #fff;
+}
+
+.header__inner {
+    width: 100%;
+    padding: 12px 0;
+}
+
+.header-utilities {
+    width: min(980px, 92vw);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.header__logo {
+    font-family: "Inika";
+    font-size: 28px;
+    letter-spacing: .06em;
+    font-weight: 400;
+    color: #82756A;
+}
+
+.header-nav__link,
+.header-nav__link button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 32px;
+    background: #f6f6f6;
+    border: 1px solid #D9C6B5;
+    color: #D9C6B5;
+    font-family: "Inika";
+    font-size: 13px;
+    letter-spacing: .05em;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 0;
+    list-style: none;
+    margin: 0;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.header-nav__link:focus-visible,
+.header-nav__link button:focus-visible {
+    outline: none;
+}
+
+.site-header {
+    flex: 0 0 auto;
+    border-bottom: 1px solid #eee6dc;
+    background: #fff;
+}
+
+.site-main {
+  flex: 1 1 auto;
+  min-height: 0; 
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================
+  共通ページタイトル（Login / Register / Contact / Confirm / Admin）
+========================================= */
+.page-title {
+    text-align: center;
+    font-family: "Inika", serif;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: .04em;
+    color: #82756A;
+    margin: 32px 0;
+}
+
+/*必須「※」*/
+.required {
+    color: #c55;
+    font-size: 12px;
+    margin-left: 4px;
+}
+
+/*エラーメッセージ */
+.error__message {
+    grid-column: 2 / 3;
+    /* 2列目（入力欄側）へ */
+    margin: 6px 0 0;
+    font-size: 12px;
+    color: #c55;
+}

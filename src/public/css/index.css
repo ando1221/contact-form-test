@@ -1,0 +1,162 @@
+/* =========================================
+  Contact入力画面：ページ全体
+========================================= */
+.contact {
+    width: min(980px, 92vw);
+    margin: 0 auto;
+}
+/* =========================================
+  Contact入力画面
+========================================= */
+.contact__form {
+    width: min(620px, 92vw);
+    margin: 0 auto;
+}
+
+.contact__row {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    column-gap: 16px;
+    row-gap: 6px;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.contact__row>label {
+    text-align: left;
+    font-size: 12px;
+    color: #82756A;
+    line-height: 1.4;
+}
+
+/* テキスト/メール/セレクト/テキストエリア */
+.contact input[type="text"],
+.contact input[type="email"],
+.contact select,
+.contact textarea {
+    width: 100%;
+    border: none;
+    background: #F4F4F4;
+    height: 34px;
+    padding: 8px 10px;
+    border-radius: 2px;
+    color: #82756A;
+    outline: none;
+    font-size: 11px;
+}
+
+.contact textarea {
+    height: auto;
+    min-height: 120px;
+    padding: 10px;
+    resize: none;
+}
+
+/* 姓・名 */
+.contact__inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+
+/* 性別（ラジオ横並び） */
+.contact__radio {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    height: 34px;
+}
+
+.contact__radio label {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 12px;
+    color: #82756A;
+}
+
+.contact__radio input {
+    accent-color: #82756A;
+}
+
+/*電話番号（3分割 + ハイフン） */
+
+.contact__tel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    
+    width: 100%;
+}
+
+.contact__tel input[type="text"] {
+    height: 34px;
+    font-size: 11px;
+    text-align: center;
+
+    border: none;
+    background: #F4F4F4;
+}
+
+.contact__tel input[name="tel1"] {
+    width: 32%;
+}
+
+.contact__tel input[name="tel2"] {
+    width: 32%;
+}
+
+.contact__tel input[name="tel3"] {
+    width: 32%;
+}
+
+.contact__tel span {
+    color: #b8ada3;
+}
+
+/* セレクトの▼ */
+.contact select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    padding-right: 34px;
+
+    background-image:
+        linear-gradient(45deg, transparent 50%, #82756A 50%),
+        linear-gradient(135deg, #82756A 50%, transparent 50%),
+        linear-gradient(to right, transparent, transparent);
+
+    background-position:
+        calc(100% - 18px) 14px,
+        calc(100% - 12px) 14px,
+        calc(100% - 34px) 0.35em;
+
+    background-size:
+        6px 6px,
+        6px 6px,
+        1px 2.2em;
+
+    background-repeat: no-repeat;
+}
+
+/* 確認画面ボタン */
+.contact__btn-area {
+    display: flex;
+    justify-content: center;
+    margin-top: 22px;
+}
+
+.contact__btn-area button {
+    height: 36px;
+    min-width: 120px;
+
+    border: 1px solid #82756A;
+    background: #82756A;
+    color: #fff;
+
+    border-radius: 2px;
+    font-size: 12px;
+    letter-spacing: .05em;
+}
