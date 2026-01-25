@@ -1,19 +1,16 @@
-# Laravel
-/vendor
 /node_modules
+/public/hot
 /public/storage
 /storage/*.key
+/vendor
 .env
-.env.*
+.env.backup
 .phpunit.result.cache
-
-# Docker / MySQL
-/docker/mysql/data
-
-# IDE
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
 /.idea
 /.vscode
-
-# OS
-.DS_Store
-*:Zone.Identifier
+docker/mysql/data/
